@@ -28,8 +28,8 @@ Self-hosted personal AI assistant inside LINE — chat, voice, vision, search, s
 
 ### [對話副駕 jev-chat-jarvis](https://github.com/SanHsien/jev-chat-jarvis)
 
-Chat co-pilot for Android: reads the conversation on screen through accessibility services, judges the other person's intent and urgency, then drafts a reply into the input box — sending stays with you. LINE support is original to this fork.
-Android 聊天副駕：透過無障礙服務讀取螢幕上的對話，先判斷對方意圖與急迫程度，再起草回覆填進輸入框，發不發由你。LINE 支援是本 fork 的原創功能。
+Chat co-pilot for Android: reads the conversation on screen through accessibility services, judges the other person's intent and urgency, then drafts a reply into the input box — sending stays with you. LINE support is original to this fork; a Windows preview for LINE desktop lives in the same repo.
+Android 聊天副駕：透過無障礙服務讀取螢幕上的對話，先判斷對方意圖與急迫程度，再起草回覆填進輸入框，發不發由你。LINE 支援是本 fork 的原創功能；同一個 repo 另有 LINE 電腦版的 Windows 預覽版。
 
 Derived from [`jev-chat/jev-chat-jarvis`](https://github.com/jev-chat/jev-chat-jarvis), independently maintained ｜衍生自上游，獨立維護。
 
@@ -70,7 +70,7 @@ Making agent behaviour constrainable and provable, not merely requested in a pro
 | Layer / 層 | Repo | |
 | --- | --- | --- |
 | Supply chain / 供應鏈 | [SkillSpector](https://github.com/SanHsien/SkillSpector) | Scan an agent skill before installing it: risk score plus a `SAFE` / `CAUTION` / `DO_NOT_INSTALL` call, runnable as a skill or an MCP install gate ｜安裝 agent skill 前先掃描，輸出風險分數與安裝建議，可當 skill 或 MCP 閘門 |
-| Dispatch / 派工決策 | [agent-advisor](https://github.com/SanHsien/agent-advisor) | Risk-gated routing across four agent runtimes ｜四種 agent runtime 的風險分流路由 |
+| Dispatch / 派工決策 | [agent-advisor](https://github.com/SanHsien/agent-advisor) | Risk-gated routing across five agent runtimes ｜五種 agent runtime 的風險分流路由 |
 | Execution / 動作攔截 | [harness-guard](https://github.com/SanHsien/harness-guard) | Runtime hooks blocking dangerous commands, unevidenced completion claims, commits over failing tests ｜攔截危險指令、無證據的完成宣稱、紅燈仍提交 |
 | Output / 產出品質 | [ai-quality-gates](https://github.com/SanHsien/ai-quality-gates) | Gherkin specs, coverage and mutation gates, architecture contracts, bounded agent-loop policy ｜可執行規格、覆蓋率與 mutation gate、架構契約、有界 loop policy |
 | Delivery / 交付流程 | [agent-cortex](https://github.com/SanHsien/agent-cortex) | Candidate, verification, independent review, completion evidence ｜候選、驗證、獨立審查與完成證據 |
