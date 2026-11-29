@@ -114,3 +114,7 @@ Making agent behaviour constrainable and provable, not merely requested in a pro
 
 - [LinkedIn](https://www.linkedin.com/in/sanhsien/) — professional profile ｜專業檔案
 - [Facebook](https://www.facebook.com/sanhsien) · [Instagram](https://www.instagram.com/sanhsien/) · [Threads](https://www.threads.com/@sanhsien) · [X](https://x.com/Hsien_3)
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
