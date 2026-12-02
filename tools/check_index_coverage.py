@@ -55,11 +55,12 @@ ANCHORS = (
 # 不屬於任何作品分類、刻意不放進索引的 repo。
 # 放進來要寫理由——這個清單是豁免，不是垃圾桶。
 #
-# 「其他」有了 `misc` 錨點之後，這裡只剩下真正不是作品的那一個。先前
+# 「其他」有了 `misc` 錨點之後，這裡只剩下真正不是作品的帳號設定 repo。先前
 # gpt-ai-assistant-docs／public-apis／github-stars-organizer-playbook 被列為豁免，
 # 其實是因為「其他」那一列沒有錨點——用豁免去補分類設計的洞，洞補好就不需要豁免了。
 EXEMPT = {
     "SanHsien": "profile README 本身，不是作品",
+    ".github": "帳號層級的社群健康檔與贊助設定，不是作品",
 }
 
 
