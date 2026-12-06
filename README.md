@@ -35,14 +35,12 @@ Derived from [`jev-chat/jev-chat-jarvis`](https://github.com/jev-chat/jev-chat-j
 
 `Kotlin` `Python` `Android` `Accessibility Service` `LINE`
 
-### [聲成文 VoxProse](https://github.com/SanHsien/voxprose)
+### [LINE Vault](https://github.com/SanHsien/line-vault)
 
-Local-first voice typing for Windows: hotkey recording, on-device Faster-Whisper transcription, optional LLM rewriting and translation, typed straight into the focused app.
-Windows 本機語音輸入：快捷鍵錄音、本機 Faster-Whisper 辨識、可選 LLM 潤飾與翻譯，直接輸入目前作用中的程式。
+Local-first Windows GUI vault for LINE chats and expiring media: E2EE media decryption and archiving, SQLite FTS5 full-text search, and optional AI summaries and action items.
+Windows 本機 LINE 對話與防過期媒體金庫：E2EE 媒體解密保存、SQLite FTS5 全文檢索，以及可選 AI 摘要與待辦追蹤。
 
-Derived from [`jfamily4tw/voicetype4tw-mac`](https://github.com/jfamily4tw/voicetype4tw-mac), independently maintained ｜衍生自上游，獨立維護。
-
-`Python` `PyQt6` `Faster-Whisper` `CUDA` `Windows`
+`Python` `SQLite FTS5` `E2EE Media` `Windows EXE` `Local-first`
 
 ### [ChannelDepot](https://github.com/SanHsien/channeldepot)
 
