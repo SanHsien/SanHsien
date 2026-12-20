@@ -16,7 +16,7 @@ I build and maintain practical, local-first tools and AI workflows—Windows-fir
 - **Windows 免安裝桌面自動化工具**：單檔或可攜式 GUI／CLI、批次資料整理、檔案匯出保存與本機排程。
 - **AI 工作流與內部系統整合**：本機／雲端模型串接、文件整理、內容自動化流程與可稽核的 Agent 執行閘門。
 
-有類似流程想自動化或討論導入評估，歡迎透過 [Threads](https://www.threads.com/@sanhsien) · [X](https://x.com/Hsien_3) 或於相關專案開 Issue 交流。
+有類似流程想自動化或討論導入評估，歡迎透過 [Threads](https://www.threads.com/@sanhsien) 或於相關專案開 Issue 交流。
 
 ## Featured Projects / 精選作品
 
@@ -121,7 +121,7 @@ Making agent behaviour constrainable and provable, not merely requested in a pro
 ## Elsewhere / 其他平台
 
 - [LinkedIn](https://www.linkedin.com/in/sanhsien/) — professional profile ｜專業檔案
-- [Instagram](https://www.instagram.com/sanhsien/) · [Threads](https://www.threads.com/@sanhsien) · [X](https://x.com/Hsien_3)
+- [Threads](https://www.threads.com/@sanhsien)
 
 ---
 
