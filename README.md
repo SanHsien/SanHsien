@@ -8,6 +8,16 @@ I build and maintain practical, local-first tools and AI workflows—Windows-fir
 
 我打造並維護實用的本機優先工具與 AI 工作流程；需要桌面整合時以 Windows 優先。公開作品涵蓋桌面工具、自架助理、瀏覽器工具，以及 agent 治理工具。
 
+### 合作與客製開發（台灣／中文溝通）
+
+開放 AI 工具客製、Vibe Coding 快速原型落地與既有流程自動化專案，以台灣客戶與繁體中文溝通為主，交付重點是「可安裝、可驗證、能長期維護」而非僅停在 Demo：
+
+- **LINE AI 助理與整合**：自架 LINE 官方帳號／個人助理、語音與圖片理解、行事曆／待辦與內部資料串接。
+- **Windows 免安裝桌面自動化工具**：單檔或可攜式 GUI／CLI、批次資料整理、檔案匯出保存與本機排程。
+- **AI 工作流與內部系統整合**：本機／雲端模型串接、文件整理、內容自動化流程與可稽核的 Agent 執行閘門。
+
+聯絡方式：[LinkedIn](https://www.linkedin.com/in/sanhsien/) · [Threads](https://www.threads.com/@sanhsien) · [Facebook](https://www.facebook.com/sanhsien)（來信請簡述需求情境與預期交付形式）
+
 ## Featured Projects / 精選作品
 
 ### [OpenShelf](https://github.com/SanHsien/openshelf)
