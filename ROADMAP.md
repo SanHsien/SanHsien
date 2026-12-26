@@ -1,11 +1,11 @@
 # 路線圖
 
 > 本 repo 後續工作的單一真相源。做完一項，就在同一個 commit 刪掉那一列；新工作只加在這裡。
-> 現況段的數字是 2026-10-29 依 `main` `d0e345a649a7` 查的快照，開工前先重查 GitHub。
+> 現況段的數字是 2026-12-26 依 `main` `181fd68` 查的快照，開工前先重查 GitHub。
 
 ## 現況
 
-GitHub profile README（public、非 fork、無 release），附兩支檢查：`tools/check_profile_links.py`（連結）與 `tools/check_index_coverage.py`（公開 repo 是否都有錨點 topic）。2026-10-29 無 open issue／PR、Dependabot 告警 0，`main` 上 CI 最近一次 success；Code scanning 未查到（API 回 404 無分析、另有權限不足訊息，不當成 0）（2026-10-29 `gh` 查詢）。每週日 23:00 UTC 的排程 CI 會因新公開 repo 缺錨點 topic 而紅，這是該檢查的預期用途，不是缺陷。
+GitHub profile README（public、非 fork、無 release），附兩支檢查：`tools/check_profile_links.py`（連結）與 `tools/check_index_coverage.py`（公開 repo 是否都有錨點 topic）。2026-12-26 無 open issue／PR、Dependabot 告警 0，`main` 上 CI 最近一次 success（`gh` 查詢；Code scanning 本次未查）。公開 repo 82 個：80 個有錨點 topic、2 個豁免。每週日 23:00 UTC 的排程 CI 會因新公開 repo 缺錨點 topic 而紅，這是該檢查的預期用途，不是缺陷。
 
 ## 近期：可以直接動手
 | 項目 | 為什麼 | 驗收方式 | 建議執行者 | 證據 |

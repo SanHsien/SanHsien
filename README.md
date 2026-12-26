@@ -31,7 +31,7 @@ Self-hosted personal AI assistant inside LINE — chat, voice, vision, search, s
 Chat co-pilot for Android: reads the conversation on screen through accessibility services, judges the other person's intent and urgency, then drafts a reply into the input box — sending stays with you. LINE support is original to this fork; a Windows preview for LINE desktop lives in the same repo.
 Android 聊天副駕：透過無障礙服務讀取螢幕上的對話，先判斷對方意圖與急迫程度，再起草回覆填進輸入框，發不發由你。LINE 支援是本 fork 的原創功能；同一個 repo 另有 LINE 電腦版的 Windows 預覽版。
 
-Derived from [`jev-chat/jev-chat-jarvis`](https://github.com/jev-chat/jev-chat-jarvis), independently maintained ｜衍生自上游，獨立維護。
+Derived from [`jev-chat/jev-chat-jarvis`](https://github.com/jev-chat/jev-chat-jarvis) and, for Windows, [`jev-chat/jev-chat-windows`](https://github.com/jev-chat/jev-chat-windows); independently maintained ｜衍生自上游，獨立維護。
 
 `Kotlin` `Python` `Android` `Accessibility Service` `LINE`
 
